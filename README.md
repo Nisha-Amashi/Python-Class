@@ -11,7 +11,7 @@ Name: Nisha C Amashi ||  SRN: R25EV030  ||  Class&sem: 3F
 | unit-3 | Inheritance, exception handling, file handling |
 | unit-4 | NumPy, SciPy, Pandas, Matplotlib | 
 | lab    | Laboratory experiments 1 to 12 |
-| til    | Weekly notes on what I learned | 
+| til    | Weekly notes on what I learnt | 
 ## How to run any program here 
 ```
   python unit-1/hello.py
