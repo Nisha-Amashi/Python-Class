@@ -45,3 +45,6 @@ robot = Point(2, 3)
 dock = Point(5, 7)
 print(f"robot {robot} -> dock {dock}")
 print("distance:", robot.dist_to(dock))
+
+
+

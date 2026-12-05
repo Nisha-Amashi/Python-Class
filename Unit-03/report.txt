@@ -1,0 +1,1 @@
+the robot moved to the dock and the robot waited for the next mission while the operator checked the plan
